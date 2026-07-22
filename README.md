@@ -1,1 +1,1 @@
-# hanfordhotels.github.io
+# hanford.github.io
